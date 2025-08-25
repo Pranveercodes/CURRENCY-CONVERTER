@@ -1,0 +1,95 @@
+*{
+    margin:0;
+    padding: 0;
+}
+.select-conatiner{
+    display: flex;
+}
+
+.container{
+    height: 45rem;
+    width:100%;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+   
+h2{ 
+    text-align: center;
+    color: black;
+}
+
+
+.main{
+    background-color:brown;
+    height: 30rem;
+    width: 50rem;
+    
+    
+    color:white;
+    
+    
+}
+
+
+
+
+
+.msg{
+    margin: 20px;
+    padding: 10px;
+    position: relative;
+    padding:1rem;
+   left: 217px;
+   top: 5px;
+   border: none;
+   border-radius: 10px;
+   font-size: 26px;
+   
+}
+
+
+.btn{
+    margin: 20px;
+    padding: 10px;
+    position: relative;
+    padding:1rem;
+   left: 313px;
+   top: 5px;
+   border: none;
+   border-radius: 10px;
+background-color: blueviolet;
+color:floralwhite;
+   
+}
+
+
+    
+    
+form,input{
+    border-radius: 4rem;
+    border:none;
+
+}
+form input{
+     border: 2px solid grey;
+     background-color: burlywood;
+     font-size: 1.25rem;
+}
+
+.dropdown{   
+    display: flex;
+    justify-content: space-around;
+    font-size: 2rem;
+    align-items:center;
+    
+    
+}
+p{
+    text-align: center;
+}
+.amount{
+    text-align: center;
+    font-size: 25px;
+}
+
