@@ -2,6 +2,9 @@
     margin:0;
     padding: 0;
 }
+body{
+    background-image: url(188743.jpg);
+}
 .select-conatiner{
     display: flex;
 }
@@ -12,6 +15,9 @@
     display:flex;
     justify-content: center;
     align-items: center;
+    
+   
+   
 }
    
 h2{ 
@@ -25,11 +31,14 @@ h2{
     height: 30rem;
     width: 50rem;
     
-    
     color:white;
-    
-    
+    background: transparent;
+    backdrop-filter: blur(10px);
+    border: 2px solid white;
 }
+    
+    
+
 
 
 
@@ -67,14 +76,16 @@ color:floralwhite;
     
     
 form,input{
-    border-radius: 4rem;
+    border-radius:4rem;
     border:none;
+
 
 }
 form input{
      border: 2px solid grey;
      background-color: burlywood;
      font-size: 1.25rem;
+     
 }
 
 .dropdown{   
